@@ -1,0 +1,5 @@
+{
+  "name": "Grandmaster Chess",
+  "description": "A fully-featured chess game with AI, move validation, and strict rule enforcement.",
+  "requestFramePermissions": []
+}
